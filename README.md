@@ -7,7 +7,7 @@
 
 - im a 17 yr old full stack dev in toronto 🇨🇦, working at [magic hour (yc w24)](https://magichour.ai/)
 - making apps and [solving problems](https://dmoj.ca/user/advayc)
-- prev worked with: [futuremd](https://futuremd.net/) & [neurotechuoft](https://neurotechuoft.ca/)
+- prev worked with: [futuremd](https://web.archive.org/web/20250826080611/https://futuremd.net/) & [neurotechuoft](https://neurotechuoft.ca/)
 - recently i built:
   - [Engine](https://chess.advay.ca/) (chess engine + game analysis tool for chess, using a convolutional neural network for piece detection)
   - [gq atlas](https://space.advay.ca/) (earth climate visualization, won another nasa hackathon) 
